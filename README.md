@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🌌 Dijital İnsan İkizi (`dijital-insan-ikizi`)
 
 > **"İnsan vücudu yalnızca tıbbi bir organizma değil; milyarlarca yıllık evrimsel optimizasyonla üretilmiş, 20 Watt güçle çalışan bir süper bilgisayara, kendi kendini onaran akıllı malzemelere, moleküler nanomotorlara ve sıfır-gün tehditlerini tanıyan otonom bir savunma ağına sahip en üst düzey mühendislik sistemidir."**
