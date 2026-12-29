@@ -395,3 +395,10 @@ class TimusNegatifSecilimSavunmasi:
 Hesaplamalı biyoloji, biyofizik, sistem mühendisliği, siber güvenlik, robotik ve bilimsel makine öğrenmesi (SciML) alanlarında çalışan tüm araştırmacıların katkıları açıktır. Yeni bir katman modülü, biyomimetik algoritma veya açık kaynak motor adaptörü eklemek için Pull Request açabilirsiniz.
 
 Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak sunulmaktadır.
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
